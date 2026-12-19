@@ -26,6 +26,7 @@ A mix of free and paid tools; the design programs mostly have free plans for one
 - [Framer](https://www.framer.com) - Design a website and publish it from the same tool.
 - [Affinity](https://www.affinity.studio) - Vector, photo and layout work in one professional app.
 - [Adobe Creative Cloud](https://www.adobe.com/creativecloud.html) - Photoshop, Illustrator, InDesign and the rest, by subscription.
+- [Kite (kite.new)](https://kite.new) - Agent-first design tool where humans and AI agents edit the same HTML/CSS canvas; hosted MCP server.
 
 ## Inspiration
 
