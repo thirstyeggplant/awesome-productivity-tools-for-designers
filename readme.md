@@ -81,6 +81,7 @@ A mix of free and paid tools; the design programs mostly have free plans for one
 - [Eagle](https://eagle.cool) - Organises a library of reference images; paid.
 - [PureRef](https://www.pureref.com) - Keeps reference images in one floating board.
 - [Loom](https://www.loom.com) - Record a walk-through of a design.
+- [ReMynd](https://remyndai.com) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 
 ## Testing with people
 
